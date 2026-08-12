@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" role="img" aria-label="Placeholder portrait of Sister Corita Kent">
+  <rect width="300" height="300" fill="#888888"/>
+  <rect x="24" y="24" width="252" height="252" fill="none" stroke="#1A1A1A" stroke-width="1"/>
+  <rect x="90" y="90" width="48" height="48" fill="#1A1A1A"/>
+  <rect x="162" y="162" width="48" height="48" fill="#1A1A1A"/>
+  <text x="150" y="240" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#1A1A1A">CK</text>
+</svg>
